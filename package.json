@@ -1,0 +1,30 @@
+{
+  "name": "cypress-sample-automation",
+  "version": "1.0.0",
+  "description": "Cypress automation framework for the SauceDemo website, featuring POM structure, reusable commands, and end-to-end test coverage for login, products, cart, and checkout flows. Ideal for learning and practicing modern UI test automation.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JanakaSajith/cypress-sample-automation.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/JanakaSajith/cypress-sample-automation/issues"
+  },
+  "homepage": "https://github.com/JanakaSajith/cypress-sample-automation#readme",
+  "devDependencies": {
+    "cypress": "^15.7.1",
+    "cypress-xpath": "^2.0.1",
+    "eslint": "^9.39.1",
+    "mochawesome": "^7.1.4",
+    "mochawesome-merge": "^5.1.0",
+    "mochawesome-report-generator": "^6.3.2",
+    "prettier": "^3.7.4"
+  }
+}
